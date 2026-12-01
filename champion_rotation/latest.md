@@ -1,40 +1,40 @@
-# S&P 500 Champion Monitor — 2026-11-30
+# S&P 500 Champion Monitor — 2026-12-01
 
 Research-only, **not** a buy/sell instruction. Signals are calculated after a completed US market session. A changed TARGET is **not a filled order**.
 
 - Model allocation: **USD $100 per strategy** (**USD $200 total**), independent shadow portfolios; no trades have been simulated or executed.
 - Current membership: 503 names. **Survivorship bias** applies to retrospective use; delisted names are missing.
 - C: YTD adjusted-price winner, 5 percentage-point lead, **3 consecutive qualifying trading sessions**. HOLD TARGET. Tracking target: **MRNA**.
-- D: trailing 252-session adjusted-price winner, reviewed **once per US trading week**, 5 percentage-point lead. HOLD TARGET. Tracking target: **MRNA**.
+- D: trailing 252-session adjusted-price winner, reviewed **once per US trading week**, 5 percentage-point lead. HOLD TARGET (already reviewed this ISO week). Tracking target: **MRNA**.
 - Do not infer profitability from changing targets. Initial TARGET does not imply you already hold the stock.
 
 ## C: YTD leaders
 | Rank | Ticker | Adjusted return |
 |---:|---|---:|
-| 1 | MRNA | +726.72% |
-| 2 | SNDK | +202.74% |
-| 3 | DELL | +163.63% |
-| 4 | OKTA | +150.03% |
-| 5 | MU | +142.10% |
-| 6 | MPC | +131.82% |
-| 7 | BE | +121.45% |
-| 8 | PANW | +119.31% |
-| 9 | VLO | +112.51% |
-| 10 | STX | +105.32% |
+| 1 | MRNA | +708.85% |
+| 2 | SNDK | +216.35% |
+| 3 | DELL | +183.39% |
+| 4 | BE | +161.50% |
+| 5 | MU | +156.51% |
+| 6 | OKTA | +138.56% |
+| 7 | MPC | +136.94% |
+| 8 | VLO | +119.88% |
+| 9 | AMD | +116.52% |
+| 10 | STX | +116.27% |
 
 ## D: trailing 252-session leaders
 | Rank | Ticker | Adjusted return |
 |---:|---|---:|
-| 1 | MRNA | +874.81% |
-| 2 | SNDK | +234.19% |
-| 3 | MU | +200.20% |
-| 4 | OKTA | +168.37% |
-| 5 | DELL | +149.03% |
-| 6 | PANW | +117.94% |
-| 7 | HPE | +111.12% |
-| 8 | STX | +108.21% |
-| 9 | WDC | +104.28% |
-| 10 | AMD | +99.67% |
+| 1 | MRNA | +818.13% |
+| 2 | SNDK | +236.33% |
+| 3 | MU | +209.71% |
+| 4 | DELL | +167.52% |
+| 5 | OKTA | +156.79% |
+| 6 | HPE | +117.25% |
+| 7 | STX | +115.82% |
+| 8 | AMD | +113.17% |
+| 9 | PANW | +109.10% |
+| 10 | BE | +108.00% |
 
 ## Data controls
 Yahoo Finance via yfinance is unofficial and may be delayed or revised. Prices use adjusted closes rather than tradeable entry fills. The index membership list is scraped from Wikipedia and may change. Failures stop the pipeline and do not generate a trade signal. Weekly D review uses the first successfully observed trading session of the ISO week. No brokerage integration or tax/slippage calculation. The USD 200 allocation is a notional reference only.
