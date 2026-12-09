@@ -1,4 +1,4 @@
-# S&P 500 Champion Monitor — 2026-12-08
+# S&P 500 Champion Monitor — 2026-12-09
 
 Research-only, **not** a buy/sell instruction. Signals are calculated after a completed US market session. A changed TARGET is **not a filled order**.
 
@@ -11,30 +11,30 @@ Research-only, **not** a buy/sell instruction. Signals are calculated after a co
 ## C: YTD leaders
 | Rank | Ticker | Adjusted return |
 |---:|---|---:|
-| 1 | MRNA | +770.40% |
-| 2 | SNDK | +201.96% |
-| 3 | DELL | +174.54% |
-| 4 | OKTA | +158.44% |
-| 5 | PANW | +155.76% |
-| 6 | MU | +133.22% |
-| 7 | FTNT | +132.41% |
-| 8 | SN | +127.84% |
-| 9 | MPC | +125.85% |
-| 10 | CRWD | +119.50% |
+| 1 | MRNA | +748.97% |
+| 2 | SNDK | +214.84% |
+| 3 | DELL | +184.19% |
+| 4 | MU | +159.14% |
+| 5 | PANW | +147.49% |
+| 6 | OKTA | +141.19% |
+| 7 | MPC | +128.24% |
+| 8 | BE | +122.80% |
+| 9 | SN | +122.46% |
+| 10 | FTNT | +121.40% |
 
 ## D: trailing 252-session leaders
 | Rank | Ticker | Adjusted return |
 |---:|---|---:|
-| 1 | MRNA | +826.64% |
-| 2 | SNDK | +213.74% |
-| 3 | MU | +180.71% |
-| 4 | OKTA | +160.18% |
-| 5 | DELL | +148.79% |
-| 6 | PANW | +136.93% |
-| 7 | SN | +135.32% |
-| 8 | FTNT | +112.33% |
-| 9 | HPE | +105.88% |
-| 10 | VLO | +102.48% |
+| 1 | MRNA | +795.10% |
+| 2 | SNDK | +231.47% |
+| 3 | MU | +199.66% |
+| 4 | DELL | +154.78% |
+| 5 | OKTA | +138.93% |
+| 6 | PANW | +133.36% |
+| 7 | SN | +128.08% |
+| 8 | FTNT | +110.48% |
+| 9 | VLO | +103.96% |
+| 10 | HPE | +101.17% |
 
 ## Data controls
 Yahoo Finance via yfinance is unofficial and may be delayed or revised. Prices use adjusted closes rather than tradeable entry fills. The index membership list is scraped from Wikipedia and may change. Failures stop the pipeline and do not generate a trade signal. Weekly D review uses the first successfully observed trading session of the ISO week. No brokerage integration or tax/slippage calculation. The USD 200 allocation is a notional reference only.
