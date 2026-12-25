@@ -4,8 +4,8 @@ Research-only, **not** a buy/sell instruction. Signals are calculated after a co
 
 - Model allocation: **USD $100 per strategy** (**USD $200 total**), independent shadow portfolios; no trades have been simulated or executed.
 - Current membership: 503 names. **Survivorship bias** applies to retrospective use; delisted names are missing.
-- C: YTD adjusted-price winner, 5 percentage-point lead, **3 consecutive qualifying trading sessions**. HOLD TARGET. Tracking target: **MRNA**.
-- D: trailing 252-session adjusted-price winner, reviewed **once per US trading week**, 5 percentage-point lead. HOLD TARGET (already reviewed this ISO week). Tracking target: **MRNA**.
+- C: YTD adjusted-price winner, 5 percentage-point lead, **3 consecutive qualifying trading sessions**. ALREADY CHECKED. Tracking target: **MRNA**.
+- D: trailing 252-session adjusted-price winner, reviewed **once per US trading week**, 5 percentage-point lead. ALREADY CHECKED. Tracking target: **MRNA**.
 - Do not infer profitability from changing targets. Initial TARGET does not imply you already hold the stock.
 
 ## C: YTD leaders
